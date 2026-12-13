@@ -5,7 +5,11 @@ Official Northern Apex customer app downloads.
 - [Download for Windows 11 — x64 EXE](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.exe)
 - [Download for macOS 15.1 or later — Intel and Apple Silicon DMG](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.dmg)
 
-Current development version: **0.2.17**. Use with Northern Apex Operator 0.2.17.
+Current development version: **0.2.18**. Use with Northern Apex Operator 0.2.18.
+
+Enter your technician’s five-minute code and select **Start session**. If prompted, review your appointment and sign via the link in your latest booking email. Return to Connect, select **Check signature** and confirm the software authorization before connecting. If your code expires, ask your technician for a new one.
+
+**Test connection** is optional and works without a booking. See the [setup guide](https://northern-apex.com/setup-guide) for help.
 
 Follow the highlighted step in Connect. The animated LIVE badge shows when your technician is connected. Find network and support tools under **Session details**.
 
