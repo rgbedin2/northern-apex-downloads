@@ -5,9 +5,11 @@ Official Northern Apex customer app downloads.
 - [Download for Windows 11 — x64 EXE](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.exe)
 - [Download for macOS 15.1 or later — Intel and Apple Silicon DMG](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.dmg)
 
-Current development version: **0.2.15**. Use with Northern Apex Operator 0.2.15.
+Current development version: **0.2.16**. Use with Northern Apex Operator 0.2.16.
 
-Connect keeps diagnostics and backup tools under **Session details**. Support requests and errors show the export button directly. During the iDrive 6 HUD map check, stay parked and zoom in and out in Apple Maps when prompted. Confirm only when you can see a street map on the windshield HUD and hear normal CarPlay audio.
+Follow the highlighted step in Connect. The animated LIVE badge shows when your technician is connected. Find network and support tools under **Session details**.
+
+For iDrive 6 HUD maps, stay parked and zoom in and out in Apple Maps when prompted. If the map appears only in the instrument cluster, enable the car’s HUD navigation view. Confirm only when you can see the street map projected on the windshield, zoom works and CarPlay audio sounds normal.
 
 If a step fails, keep Connect open and ENET connected. Your technician can collect support diagnostics; use **Save support ZIP…** to save the report and share it with Northern Apex. Reports contain diagnostic logs and hashes, exclude original-file backups and firmware, and identify unavailable checks. Installation is never repeated automatically.
 
