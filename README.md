@@ -5,9 +5,11 @@ Official Northern Apex customer app downloads.
 - [Download for Windows 11 — x64 EXE](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.exe)
 - [Download for macOS 15.1 or later — Intel and Apple Silicon DMG](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.dmg)
 
-Current development version: **0.2.13**. Use with Northern Apex Operator 0.2.13.
+Current development version: **0.2.14**. Use with Northern Apex Operator 0.2.14.
 
-This version adds technician-guided live CarPlay HUD/maps installation for matching G-series NBT Evo / iDrive 6 cars. It includes compatibility checks, original-file backups, clear restart instructions and a live-map confirmation. Your technician will check whether your head unit is supported; existing wireless CarPlay, a digital cluster and factory HUD are required.
+This version improves the guided CarPlay HUD/maps setup with clearer prerequisite checks, restart waiting, protected installation checkpoints and read-only inspection after an interrupted job. Your technician will check whether your G-series NBT Evo / iDrive 6 head unit is supported; existing wireless CarPlay, a digital cluster and factory HUD are required.
+
+If a step fails, keep Connect open and ENET connected. Your technician can collect support diagnostics; use **Save support ZIP…** to save the report and share it with Northern Apex. Reports contain diagnostic logs and hashes, exclude original-file backups and firmware, and identify unavailable checks. Installation is never repeated automatically.
 
 Automatic ENET setup remains enabled by default. Approve the system administrator prompt if asked; there are no IP addresses to enter. The app restores the previous network settings at session end. Existing suitable manual configurations remain unchanged.
 
