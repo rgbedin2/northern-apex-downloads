@@ -5,9 +5,11 @@ Official Northern Apex customer app downloads.
 - [Download for Windows 11 — x64 EXE](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.exe)
 - [Download for macOS 15.1 or later — Intel and Apple Silicon DMG](https://github.com/rgbedin2/northern-apex-downloads/releases/latest/download/Northern-Apex-Connect.dmg)
 
-Current development version: **0.2.16**. Use with Northern Apex Operator 0.2.16.
+Current development version: **0.2.17**. Use with Northern Apex Operator 0.2.17.
 
 Follow the highlighted step in Connect. The animated LIVE badge shows when your technician is connected. Find network and support tools under **Session details**.
+
+Before iDrive 6 HUD map setup, your technician can run a read-only compatibility check. Connect shows separate results for the CarPlay library, BMW Connectivity and the display. If setup is blocked, choose **Save compatibility report…** and review the text file before sharing it. It includes software identifiers, file hashes and check results. The app does not send it to the map developers.
 
 For iDrive 6 HUD maps, stay parked and zoom in and out in Apple Maps when prompted. If the map appears only in the instrument cluster, enable the car’s HUD navigation view. Confirm only when you can see the street map projected on the windshield, zoom works and CarPlay audio sounds normal.
 
